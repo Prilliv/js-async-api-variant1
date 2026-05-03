@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GitHub User Explorer</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app">
+    <h1>GitHub User Explorer</h1>
+
+    <div class="search-box">
+      <input id="usernameInput" type="text" placeholder="Введіть GitHub username" />
+      <button id="searchBtn">Пошук</button>
+    </div>
+
+    <div id="loading" class="loading hidden">Завантаження...</div>
+    <div id="error" class="error hidden"></div>
+
+    <section id="profile" class="profile hidden"></section>
+
+    <div id="sortBlock" class="sort-block hidden">
+      <label for="sortSelect">Сортувати репозиторії:</label>
+      <select id="sortSelect">
+        <option value="stars">За зірками</option>
+        <option value="forks">За форками</option>
+        <option value="updated">За оновленням</option>
+      </select>
+    </div>
+
+    <section id="repos" class="repos"></section>
+
+    <section id="repoDetails" class="repo-details hidden"></section>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
